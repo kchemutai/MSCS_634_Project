@@ -1,0 +1,35 @@
+# Python virtual environment
+venv/
+env/
+.env/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Generated plot images (optional — remove these lines if you want to keep them)
+*.png
+*.jpg
+*.jpeg
+
+# Python egg / build files
+*.egg-info/
+dist/
+build/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Logs
+*.log
